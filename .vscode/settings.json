@@ -1,0 +1,12 @@
+{
+  "mcp.servers": {
+    "json-database": {
+      "command": "node",
+      "args": ["c:\\Users\\ereni\\mcp-tone\\src\\index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  },
+  "mcp.enabled": true
+}

@@ -1,0 +1,2531 @@
+{
+  "logs": [
+    {
+      "id": "audit_1756288064512_ja0uxupd1",
+      "timestamp": "2025-08-27T09:47:44.513Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T09:47:44.510Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756288100527_oj5pnkjsp",
+      "timestamp": "2025-08-27T09:48:20.527Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T09:48:20.520Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756288114097_aqmpo0iwe",
+      "timestamp": "2025-08-27T09:48:34.097Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "SENSITIVE_DATA_ACCESSED",
+      "category": "data_access",
+      "level": "warn",
+      "details": {
+        "resource": "all_audit_logs",
+        "limit": 200
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756293422922_14fefamqc",
+      "timestamp": "2025-08-27T11:17:02.922Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:17:02.919Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756293432134_md3oq3mu9",
+      "timestamp": "2025-08-27T11:17:12.134Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:17:12.128Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756294069303_6hnr00b4f",
+      "timestamp": "2025-08-27T11:27:49.303Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:27:49.292Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295412355_kv0tios2w",
+      "timestamp": "2025-08-27T11:50:12.355Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:50:12.334Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295441402_hjxbmomke",
+      "timestamp": "2025-08-27T11:50:41.402Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:50:41.393Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295455969_5hrs57yen",
+      "timestamp": "2025-08-27T11:50:55.969Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:50:55.962Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295473983_340w4cytq",
+      "timestamp": "2025-08-27T11:51:13.983Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:51:13.975Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295500970_qg3z7o0hh",
+      "timestamp": "2025-08-27T11:51:40.970Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:51:40.962Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295596715_31izsg4eo",
+      "timestamp": "2025-08-27T11:53:16.715Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:53:16.708Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295606734_rj1b11o8v",
+      "timestamp": "2025-08-27T11:53:26.734Z",
+      "userId": null,
+      "userRole": null,
+      "action": "LOGIN_FAILED",
+      "category": "authentication",
+      "level": "warn",
+      "details": {
+        "email": "admin@company",
+        "reason": "user_not_found"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295617651_jxoqawv4l",
+      "timestamp": "2025-08-27T11:53:37.651Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:53:37.644Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295633851_gzb0qzmw9",
+      "timestamp": "2025-08-27T11:53:53.851Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:53:53.843Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295638313_9z4zfrs8v",
+      "timestamp": "2025-08-27T11:53:58.313Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T11:53:58.312Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295694268_zhl27kb58",
+      "timestamp": "2025-08-27T11:54:54.268Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:54:54.261Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295887350_v8nzk0w0o",
+      "timestamp": "2025-08-27T11:58:07.350Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:58:07.343Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756295914082_78rm11bwy",
+      "timestamp": "2025-08-27T11:58:34.082Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T11:58:34.073Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756296448773_lry28qiut",
+      "timestamp": "2025-08-27T12:07:28.773Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:07:28.770Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756296507279_4tuibyw42",
+      "timestamp": "2025-08-27T12:08:27.279Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:08:27.271Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756296719401_cb9m95kzs",
+      "timestamp": "2025-08-27T12:11:59.401Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:11:59.393Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756296765590_tmilexycv",
+      "timestamp": "2025-08-27T12:12:45.590Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:12:45.587Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756296878028_0vr4ij5ke",
+      "timestamp": "2025-08-27T12:14:38.028Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:14:38.019Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756296887351_e31mq4wys",
+      "timestamp": "2025-08-27T12:14:47.351Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756296986065_vg7zqv09t",
+      "timestamp": "2025-08-27T12:16:26.065Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:16:26.058Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297034048_tqjqtek6i",
+      "timestamp": "2025-08-27T12:17:14.048Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:17:14.041Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297035791_gp0kab1wa",
+      "timestamp": "2025-08-27T12:17:15.791Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:17:15.791Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297056998_pk85j7pj3",
+      "timestamp": "2025-08-27T12:17:36.998Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297076037_ynyd7nxz8",
+      "timestamp": "2025-08-27T12:17:56.037Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297077648_eq8u3xiog",
+      "timestamp": "2025-08-27T12:17:57.648Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:17:57.647Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297079158_nszixb78j",
+      "timestamp": "2025-08-27T12:17:59.158Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:17:59.157Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297080750_i1nm9sje7",
+      "timestamp": "2025-08-27T12:18:00.750Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:18:00.749Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297082338_gaarhb5mj",
+      "timestamp": "2025-08-27T12:18:02.338Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:18:02.337Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297083912_9r6xho4v1",
+      "timestamp": "2025-08-27T12:18:03.912Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:18:03.912Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297085517_hzh7hspjn",
+      "timestamp": "2025-08-27T12:18:05.517Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:18:05.516Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297129577_p7dqstdad",
+      "timestamp": "2025-08-27T12:18:49.577Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:18:49.570Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297159645_8q8sw9bv1",
+      "timestamp": "2025-08-27T12:19:19.645Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:19:19.644Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297205169_99rv86avr",
+      "timestamp": "2025-08-27T12:20:05.169Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:20:05.162Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297306915_zjrorao34",
+      "timestamp": "2025-08-27T12:21:46.915Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:21:46.908Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297379479_4egaant7t",
+      "timestamp": "2025-08-27T12:22:59.479Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:22:59.476Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297443001_fvjuhv8s8",
+      "timestamp": "2025-08-27T12:24:03.001Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:24:02.993Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297458357_l1ankguce",
+      "timestamp": "2025-08-27T12:24:18.357Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:24:18.350Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297471063_i1h7homkk",
+      "timestamp": "2025-08-27T12:24:31.063Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:24:31.062Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297555538_vkkrg00nx",
+      "timestamp": "2025-08-27T12:25:55.538Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:25:55.530Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297579949_f3h39k23s",
+      "timestamp": "2025-08-27T12:26:19.949Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:26:19.942Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297587063_8fb5p3mug",
+      "timestamp": "2025-08-27T12:26:27.064Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:26:27.063Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297596210_91bkqtis5",
+      "timestamp": "2025-08-27T12:26:36.210Z",
+      "userId": 4,
+      "userRole": "employee",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "test@example.com",
+        "loginTime": "2025-08-27T12:26:36.209Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297637964_0pb72lqq0",
+      "timestamp": "2025-08-27T12:27:17.964Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:27:17.957Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297670214_eew5x53rj",
+      "timestamp": "2025-08-27T12:27:50.214Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:27:50.213Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297789532_zr22nft68",
+      "timestamp": "2025-08-27T12:29:49.532Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:29:49.532Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297854556_y33o0r8pl",
+      "timestamp": "2025-08-27T12:30:54.556Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:30:54.549Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297865061_5u2pq3gwv",
+      "timestamp": "2025-08-27T12:31:05.061Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:31:05.060Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297883895_5nsy3gva9",
+      "timestamp": "2025-08-27T12:31:23.895Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:31:23.894Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297899290_mxroz69wo",
+      "timestamp": "2025-08-27T12:31:39.290Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297932734_8jy5t49po",
+      "timestamp": "2025-08-27T12:32:12.734Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:32:12.730Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297947198_7qabz5r70",
+      "timestamp": "2025-08-27T12:32:27.198Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:32:27.191Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297951245_mgpth8x1r",
+      "timestamp": "2025-08-27T12:32:31.245Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:32:31.244Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297964343_f66j4cr9e",
+      "timestamp": "2025-08-27T12:32:44.343Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:32:44.342Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297971288_8y9u8h3nq",
+      "timestamp": "2025-08-27T12:32:51.288Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:32:51.287Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297978792_sn4gciomb",
+      "timestamp": "2025-08-27T12:32:58.792Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:32:58.791Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756297986776_u67n6a03h",
+      "timestamp": "2025-08-27T12:33:06.776Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:33:06.775Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298023332_5nz2fiu1v",
+      "timestamp": "2025-08-27T12:33:43.332Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:33:43.324Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298031355_ln1qtx38r",
+      "timestamp": "2025-08-27T12:33:51.355Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:33:51.354Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298154192_zicqluiot",
+      "timestamp": "2025-08-27T12:35:54.192Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:35:54.184Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298192573_ni9nd2ber",
+      "timestamp": "2025-08-27T12:36:32.573Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:36:32.572Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298427629_v4wwn6x2q",
+      "timestamp": "2025-08-27T12:40:27.629Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:40:27.626Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298434481_scpxzgvw9",
+      "timestamp": "2025-08-27T12:40:34.482Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:40:34.469Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298466356_dbuwohy4i",
+      "timestamp": "2025-08-27T12:41:06.356Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:41:06.349Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298486124_exyo0xskf",
+      "timestamp": "2025-08-27T12:41:26.124Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:41:26.117Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298493291_qqkwtiv4m",
+      "timestamp": "2025-08-27T12:41:33.291Z",
+      "userId": null,
+      "userRole": null,
+      "action": "LOGIN_FAILED",
+      "category": "authentication",
+      "level": "warn",
+      "details": {
+        "email": "admin@company",
+        "reason": "user_not_found"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298520589_xhr3zf2j7",
+      "timestamp": "2025-08-27T12:42:00.589Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:42:00.581Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298522525_ql3nacqjp",
+      "timestamp": "2025-08-27T12:42:02.525Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:42:02.524Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298558903_lsuhl7uht",
+      "timestamp": "2025-08-27T12:42:38.903Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298613156_9b5v81mlk",
+      "timestamp": "2025-08-27T12:43:33.156Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:43:33.148Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298621634_wbf1zep44",
+      "timestamp": "2025-08-27T12:43:41.634Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcript_detail",
+        "transcriptId": 1
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298662756_fppcab5jr",
+      "timestamp": "2025-08-27T12:44:22.756Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:44:22.748Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298682582_902kg4bql",
+      "timestamp": "2025-08-27T12:44:42.583Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:44:42.575Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298787700_r5rwqyx46",
+      "timestamp": "2025-08-27T12:46:27.700Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:46:27.693Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298822940_ru5d5pvcv",
+      "timestamp": "2025-08-27T12:47:02.940Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:47:02.933Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298883635_gxukpkfat",
+      "timestamp": "2025-08-27T12:48:03.635Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:48:03.628Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298912842_nqyxki2po",
+      "timestamp": "2025-08-27T12:48:32.842Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:48:32.835Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298959561_pdvbt8k4i",
+      "timestamp": "2025-08-27T12:49:19.561Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:49:19.554Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298961539_wvgtn8dj4",
+      "timestamp": "2025-08-27T12:49:21.539Z",
+      "userId": null,
+      "userRole": null,
+      "action": "LOGIN_FAILED",
+      "category": "authentication",
+      "level": "warn",
+      "details": {
+        "email": "admin@company",
+        "reason": "user_not_found"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298963205_ihzjv7lou",
+      "timestamp": "2025-08-27T12:49:23.205Z",
+      "userId": null,
+      "userRole": null,
+      "action": "LOGIN_FAILED",
+      "category": "authentication",
+      "level": "warn",
+      "details": {
+        "email": "admin@company",
+        "reason": "user_not_found"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298964879_3xptfvboe",
+      "timestamp": "2025-08-27T12:49:24.879Z",
+      "userId": null,
+      "userRole": null,
+      "action": "LOGIN_FAILED",
+      "category": "authentication",
+      "level": "warn",
+      "details": {
+        "email": "admin@company",
+        "reason": "user_not_found"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298966575_5pnocqn6c",
+      "timestamp": "2025-08-27T12:49:26.575Z",
+      "userId": null,
+      "userRole": null,
+      "action": "LOGIN_FAILED",
+      "category": "authentication",
+      "level": "warn",
+      "details": {
+        "email": "admin@company",
+        "reason": "user_not_found"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298968272_en0o125gt",
+      "timestamp": "2025-08-27T12:49:28.272Z",
+      "userId": null,
+      "userRole": null,
+      "action": "LOGIN_FAILED",
+      "category": "authentication",
+      "level": "warn",
+      "details": {
+        "email": "admin@company",
+        "reason": "user_not_found"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756298970020_ph101cku1",
+      "timestamp": "2025-08-27T12:49:30.020Z",
+      "userId": null,
+      "userRole": null,
+      "action": "LOGIN_FAILED",
+      "category": "authentication",
+      "level": "warn",
+      "details": {
+        "email": "admin@company",
+        "reason": "user_not_found"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756299004996_yiakg2ime",
+      "timestamp": "2025-08-27T12:50:04.996Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:50:04.989Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756299065355_dmgdklxkm",
+      "timestamp": "2025-08-27T12:51:05.355Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:51:05.348Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756299117442_fgdza1swj",
+      "timestamp": "2025-08-27T12:51:57.442Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T12:51:57.432Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756299176242_63k7x10lu",
+      "timestamp": "2025-08-27T12:52:56.242Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T12:52:56.241Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756299193728_c0lw65qqg",
+      "timestamp": "2025-08-27T12:53:13.728Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_analytics",
+        "date": "today",
+        "period": "daily"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756299212269_a12qn1kmh",
+      "timestamp": "2025-08-27T12:53:32.269Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756299683755_nw7ftcamt",
+      "timestamp": "2025-08-27T13:01:23.755Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:01:23.748Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756299704146_u9wxh5z89",
+      "timestamp": "2025-08-27T13:01:44.146Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756299821390_8z2khrv0l",
+      "timestamp": "2025-08-27T13:03:41.390Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcript_detail",
+        "transcriptId": 1
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756300465357_k1ityspnt",
+      "timestamp": "2025-08-27T13:14:25.357Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:14:25.350Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756301470174_gydklenx7",
+      "timestamp": "2025-08-27T13:31:10.174Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:31:10.168Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756301633726_a0dgcz8yd",
+      "timestamp": "2025-08-27T13:33:53.726Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:33:53.719Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756301671535_4ynthj0yx",
+      "timestamp": "2025-08-27T13:34:31.535Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:34:31.528Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756301803472_0ive5kxfq",
+      "timestamp": "2025-08-27T13:36:43.472Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:36:43.466Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756301932909_4w2i3dbam",
+      "timestamp": "2025-08-27T13:38:52.909Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:38:52.902Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756302265385_opxp4yuqt",
+      "timestamp": "2025-08-27T13:44:25.385Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:44:25.378Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756302281568_qphw81x5u",
+      "timestamp": "2025-08-27T13:44:41.568Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:44:41.561Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756302806035_v9jfcs4e7",
+      "timestamp": "2025-08-27T13:53:26.035Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T13:53:26.027Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756303232553_77kjrj7c3",
+      "timestamp": "2025-08-27T14:00:32.553Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T14:00:32.546Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756303333137_wdrdh16pe",
+      "timestamp": "2025-08-27T14:02:13.137Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-27T14:02:13.137Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756303338330_82ry7y77j",
+      "timestamp": "2025-08-27T14:02:18.330Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756304133809_3pfzj18up",
+      "timestamp": "2025-08-27T14:15:33.809Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T14:15:33.802Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756304140067_8nta35dm1",
+      "timestamp": "2025-08-27T14:15:40.067Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-27T14:15:40.060Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756370565909_beitmzzn6",
+      "timestamp": "2025-08-28T08:42:45.909Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T08:42:45.892Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756370615033_1akwzz4x2",
+      "timestamp": "2025-08-28T08:43:35.033Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T08:43:35.025Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756370675753_loilb5ba7",
+      "timestamp": "2025-08-28T08:44:35.753Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T08:44:35.749Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371501479_iyj3zpx1m",
+      "timestamp": "2025-08-28T08:58:21.479Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T08:58:21.467Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371521681_6k8m3wxbr",
+      "timestamp": "2025-08-28T08:58:41.681Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371641774_uv6xfgdm0",
+      "timestamp": "2025-08-28T09:00:41.775Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T09:00:41.765Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371650583_7vlq3z77r",
+      "timestamp": "2025-08-28T09:00:50.583Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T09:00:50.576Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371686838_w8ydlf3wk",
+      "timestamp": "2025-08-28T09:01:26.838Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T09:01:26.831Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371713034_soyvog8si",
+      "timestamp": "2025-08-28T09:01:53.034Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T09:01:53.027Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371721230_rah42ljl0",
+      "timestamp": "2025-08-28T09:02:01.230Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-28T09:02:01.230Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371745814_ibcx42kbh",
+      "timestamp": "2025-08-28T09:02:25.814Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "my_audit_logs",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371747517_n7ktkfnvn",
+      "timestamp": "2025-08-28T09:02:27.517Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-28T09:02:27.517Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756371749242_gzu27m7dz",
+      "timestamp": "2025-08-28T09:02:29.242Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-28T09:02:29.241Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756373145168_wgjhx6o50",
+      "timestamp": "2025-08-28T09:25:45.168Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T09:25:45.162Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756373172479_s23y40w4f",
+      "timestamp": "2025-08-28T09:26:12.479Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T09:26:12.471Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756373190506_6cr662699",
+      "timestamp": "2025-08-28T09:26:30.506Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T09:26:30.499Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756373198441_9536dwrof",
+      "timestamp": "2025-08-28T09:26:38.441Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-28T09:26:38.440Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756373286986_40x41hlhk",
+      "timestamp": "2025-08-28T09:28:06.986Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T09:28:06.979Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756376228966_z7ushmc7g",
+      "timestamp": "2025-08-28T10:17:08.966Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T10:17:08.947Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756376575061_sl5uk0ra3",
+      "timestamp": "2025-08-28T10:22:55.061Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T10:22:55.052Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756376634373_f1y505z7b",
+      "timestamp": "2025-08-28T10:23:54.373Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T10:23:54.366Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756377189528_pjbao3y1z",
+      "timestamp": "2025-08-28T10:33:09.528Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T10:33:09.525Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756377227549_ahkbw01iz",
+      "timestamp": "2025-08-28T10:33:47.549Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T10:33:47.538Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756377355432_47ry22jq0",
+      "timestamp": "2025-08-28T10:35:55.432Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T10:35:55.424Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756377453259_mslmv5ukk",
+      "timestamp": "2025-08-28T10:37:33.259Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-28T10:37:33.258Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756377569016_qdfr0u3hb",
+      "timestamp": "2025-08-28T10:39:29.016Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-28T10:39:29.016Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756377594040_2ezeybooi",
+      "timestamp": "2025-08-28T10:39:54.040Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756386156193_b3mtrckm9",
+      "timestamp": "2025-08-28T13:02:36.193Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T13:02:36.184Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756386580961_ab3ndzven",
+      "timestamp": "2025-08-28T13:09:40.961Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T13:09:40.958Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756386605841_1b8vb149l",
+      "timestamp": "2025-08-28T13:10:05.841Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T13:10:05.838Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756386678680_0pdqt1rft",
+      "timestamp": "2025-08-28T13:11:18.680Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-28T13:11:18.678Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756386682737_fs9gairg5",
+      "timestamp": "2025-08-28T13:11:22.737Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "DATA_ACCESSED",
+      "category": "data_access",
+      "level": "info",
+      "details": {
+        "resource": "call_transcripts_list",
+        "limit": 50
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756386755070_hueu2eusn",
+      "timestamp": "2025-08-28T13:12:35.070Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T13:12:35.066Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756386887951_ho5wmf8ea",
+      "timestamp": "2025-08-28T13:14:47.951Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T13:14:47.944Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756388159832_8sxlcgqw8",
+      "timestamp": "2025-08-28T13:35:59.832Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T13:35:59.829Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756388208978_1jk4xsix6",
+      "timestamp": "2025-08-28T13:36:48.978Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T13:36:48.971Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756388274171_hfy525nks",
+      "timestamp": "2025-08-28T13:37:54.171Z",
+      "userId": null,
+      "userRole": null,
+      "action": "SYSTEM_STARTED",
+      "category": "system",
+      "level": "info",
+      "details": {
+        "timestamp": "2025-08-28T13:37:54.162Z",
+        "nodeVersion": "v22.18.0",
+        "platform": "win32"
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    },
+    {
+      "id": "audit_1756388312171_th18z6n8p",
+      "timestamp": "2025-08-28T13:38:32.171Z",
+      "userId": 3,
+      "userRole": "admin",
+      "action": "LOGIN_SUCCESS",
+      "category": "authentication",
+      "level": "info",
+      "details": {
+        "email": "admin@company.com",
+        "loginTime": "2025-08-28T13:38:32.170Z",
+        "tokenGenerated": true
+      },
+      "ipAddress": "unknown",
+      "userAgent": "MCP-Client",
+      "sessionId": null
+    }
+  ]
+}
