@@ -2,6 +2,10 @@
 
 Claude Desktop ile entegre çalışan JSON tabanlı veritabanı MCP sunucusu.
 
+<a href="https://glama.ai/mcp/servers/@yusuferenkt/mcp-database">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@yusuferenkt/mcp-database/badge" alt="JSON Database Server MCP server" />
+</a>
+
 ## Özellikler
 
 - **Kimlik Doğrulama**: JWT tabanlı güvenli giriş sistemi
